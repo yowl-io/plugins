@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "yowl": {
+      "type": "http",
+      "url": "https://yowl.io/mcp"
+    }
+  }
+}

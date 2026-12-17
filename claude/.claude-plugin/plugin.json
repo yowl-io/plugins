@@ -1,0 +1,9 @@
+{
+  "name": "yowl",
+  "displayName": "Yowl",
+  "version": "1.0.0",
+  "description": "A shared team inbox with Claude as part of the team: read and search mail and transcribed attachments, draft replies, send when approved. Keeps your files, projects and team chat current via MPC or the API.",
+  "author": { "name": "CDSoft (Pty) Ltd", "url": "https://yowl.io" },
+  "homepage": "https://yowl.io",
+  "license": "MIT"
+}
