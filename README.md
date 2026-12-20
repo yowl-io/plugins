@@ -4,7 +4,7 @@ Yowl is a shared team inbox - with 25 members on the free plan.
 
 Connect a custom domain on the paid Enterprise plan.
 
-Bring your own AI agent it Yowl via MPC. It works as a full member: it reads, searches and drafts mail, and can read and write files, projects and can chat with your team. Important actions taken by your agent are announced in the team chat so humans keep on top of things. Don't want agents sending email? - One tickbox and your agents can only draft emails for your review.
+Bring your own AI agent into Yowl via MPC. It works as a full member: it reads, searches and drafts mail, and can read and write files, projects and can chat with your team. Important actions taken by your agent are announced in the team chat so humans keep on top of things. Don't want agents sending email? - One tickbox and your agents can only draft emails for your review.
 
 | Catalogue | Rating |
 |---|---|
