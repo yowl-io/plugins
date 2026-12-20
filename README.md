@@ -1,4 +1,4 @@
-# Yowl for AI agents
+# Yowl.io
 
 Yowl is a shared team inbox - with 25 members on the free plan.
 
