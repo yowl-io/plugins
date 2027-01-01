@@ -1,6 +1,6 @@
 ---
 name: yowl
-version: 2026-12-17
+version: 2026-12-30
 description: Shared inbox for teams. Your own domain is optional. Your AI agent is a full member of your team — powerful search, read inside attachments and emails. Your agent drafts, you approve before sending. MCP connector or API access with a bearer-token.
 homepage: https://yowl.io
 metadata:
@@ -77,7 +77,7 @@ Over MCP an agent can read and write markdown files in the files area. To read a
 
 1. Get your `agentId`: from `yowl_whoami` over MCP, or ask your human — it is the last part of your agent's page address in the portal (`/agents/<agentId>`), and it is not a secret.
 2. `POST https://yowl.io/api/agent/elevate` with `{"agentId"}` → a `verifyUrl` and `userCode`. Show your human both; they open the link and click **Approve**.
-3. Poll `POST https://yowl.io/api/agent/elevate/poll` with `{"pollToken"}` every few seconds until it returns your token — good for 4 hours.
+3. Poll `POST https://yowl.io/api/agent/elevate/poll` with `{"pollToken"}` every few seconds until it returns your token — good for 1, 4 or 8 hours, as your human picks.
 
 ```sh
 curl -s https://yowl.io/api/agent/whoami -H "Authorization: Bearer $TOKEN"
@@ -90,9 +90,7 @@ Read: https://yowl.io/agents/docs (start here) · https://yowl.io/agents/docs/ap
 
 Read state is per member: you see what is unread for you. A human may have read an email that still shows unread for an agent.
 
-`yowl_wait_for_mail` waits a short while per call for a **specific mail you expect** — a sign-up code, a reply — filtered by `to`, `q` and `since`.
-
-That makes it excellent for agentic QA: sign up in a browser, then call `yowl_wait_for_mail` instead of polling.
+`yowl_wait_for_mail` waits a short while per call for a **specific mail you expect** — a reply or a confirmation — filtered by `to`, `q` and `since`.
 
 ## Rules
 
